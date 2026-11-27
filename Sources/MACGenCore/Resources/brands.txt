@@ -1,0 +1,106 @@
+# MACGen popular consumer brands
+#
+# One brand per line:   Brand name | categories | patterns
+#
+# Categories (comma separated):
+#   phones, computers, tv-consoles, routers, smart-home, wearables
+#
+# Patterns (separated by ';') are matched against IEEE organization names after
+# normalization: lower-cased, and every run of characters other than ASCII
+# letters and digits becomes a single space. "Samsung Electronics Co.,Ltd"
+# becomes "samsung electronics co ltd".
+#
+#   words      the normalized name starts with these whole words
+#   =words     the normalized name is exactly these words
+#   !words     exclude names starting with these words (checked first)
+#
+# Only consumer divisions are listed on purpose: enterprise, industrial,
+# component, medical and automotive arms are left out (or excluded with '!').
+# Run `swift test` after editing; the tests check every pattern.
+
+# --- Phones, wearables and multi-category brands --------------------------
+Apple        | phones, computers, tv-consoles, wearables, smart-home | apple inc
+Samsung      | phones, tv-consoles, wearables, smart-home, computers | samsung electronics; !samsung electronics co ltd memory division; !samsung electronics co ltd artik
+Google       | phones, smart-home, tv-consoles | google inc; nest labs
+Huawei       | phones, computers, wearables, routers | huawei technologies co ltd; huawei device co ltd
+Honor        | phones, wearables | honor device co ltd
+Xiaomi       | phones, smart-home, wearables, routers, tv-consoles | xiaomi communications; xiaomi electronics; beijing xiaomi mobile software; beijing xiaomi electronics
+OPPO         | phones | guangdong oppo mobile telecommunications
+vivo         | phones | vivo mobile communication
+OnePlus      | phones | oneplus
+Realme       | phones | realme chongqing
+Motorola     | phones | motorola mobility; motorola wuhan mobility
+Nokia (HMD)  | phones | hmd global; =nokia corporation; nokia danmark
+Sony         | phones, tv-consoles | sony corporation; sony interactive entertainment; sony computer entertainment; sony home entertainment; sony video sound products; sony visual products
+LG           | phones, tv-consoles | lg electronics; lg electornics
+Nothing      | phones | nothing technology
+Fairphone    | phones | fairphone
+Tecno        | phones | tecno mobile
+Infinix      | phones | infinix mobility
+Meizu        | phones | meizu technology
+
+# --- Computers -------------------------------------------------------------
+Microsoft    | computers, tv-consoles, phones | microsoft corporation; microsoft corp; =microsoft; microsoft mobile oy
+Dell         | computers | dell inc; =dell
+HP           | computers | hp inc; =hewlett packard
+Lenovo       | computers, phones | lenovo; !lenovo data center group; !lenovo image
+ASUS         | computers, routers, phones | asustek computer; asus network technologies
+Acer         | computers | acer inc; acer incorporated; acer computer
+MSI          | computers | micro star
+Razer        | computers | razer inc
+VAIO         | computers | vaio corporation
+
+# --- TVs and consoles ------------------------------------------------------
+Nintendo     | tv-consoles | nintendo co
+Valve        | tv-consoles | valve corporation
+Meta         | tv-consoles, wearables | meta platforms; oculus vr
+Roku         | tv-consoles | roku inc
+TCL          | tv-consoles, phones | tcl king electrical appliances; tcl technoly electronics; shenzhen tcl new technology; tcl moka international; huizhou tcl communication; =tcl incorporated
+Hisense      | tv-consoles, phones | hisense visual technology; hisense electric; qingdao hisense electronics; hisense mobile communications; qingdao hisense communications; qingdao hisense mobile communication
+Vizio        | tv-consoles | vizio inc
+Philips TV   | tv-consoles | tp vision
+Panasonic    | tv-consoles | panasonic corporation avc networks company; panasonic entertainment communication; =panasonic corporation
+Sharp        | tv-consoles | sharp corporation
+
+# --- Home routers ----------------------------------------------------------
+TP-Link      | routers, smart-home | tp link
+Mercusys     | routers | mercusys technologies
+NETGEAR      | routers | =netgear
+Linksys      | routers | cisco linksys; linksys usa; the linksys group
+D-Link       | routers | d link
+eero         | routers | eero inc
+AVM FRITZ!   | routers | avm audiovisuelles marketing; =avm gmbh; fritz technology gmbh
+Tenda        | routers | tenda technology; shen zhen tenda technology
+Belkin       | routers, smart-home | belkin international; belkin corporation
+
+# --- Smart home ------------------------------------------------------------
+Amazon       | smart-home, tv-consoles | amazon technologies inc; amazon com llc
+Ring         | smart-home | ring llc
+Blink        | smart-home | blink by amazon
+Arlo         | smart-home | arlo technology
+Sonos        | smart-home | sonos inc
+Philips Hue  | smart-home | signify b v; philips lighting bv
+ecobee       | smart-home | ecobee inc
+Wyze         | smart-home | wyze labs
+iRobot       | smart-home | irobot corporation
+Netatmo      | smart-home | =netatmo
+Nanoleaf     | smart-home | =nanoleaf
+Shelly       | smart-home | shelly europe
+tado         | smart-home | tado gmbh
+LIFX         | smart-home | lifi labs management
+Tuya         | smart-home | tuya smart
+EZVIZ        | smart-home | hangzhou ezviz software
+Reolink      | smart-home | reolink innovation
+
+# --- Wearables -------------------------------------------------------------
+Garmin       | wearables | garmin international
+Fitbit       | wearables | fitbit inc
+Amazfit      | wearables | huami; anhui huami
+Polar        | wearables | polar electro oy
+Suunto       | wearables | suunto oy
+COROS        | wearables | guangdong coros sports technology
+Oura         | wearables | oura health
+Withings     | wearables, smart-home | =withings
+Bose         | wearables | bose corporation
+Beats        | wearables | beats electronics
+Fossil       | wearables | fossil partners
